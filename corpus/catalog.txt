@@ -40,13 +40,13 @@ write the title as a link instead.
 - 1 | Beyond AI in the wild: optimizing root cause analysis with Multi-Agent Systems (2026-01-01) | 2026 | url: https://hdl.handle.net/10589/250037
 - 10.1109/JIOT.2026.3719782 | Weakly Supervised Occupancy Prediction for HVAC Optimization in Digital Twins Smart Campuses (2026-01-01) | IEEE Internet of Things Journal 2026 | url: https://doi.org/10.1109/JIOT.2026.3719782
 
-## Tools he uses (31)
-- code-ai: Astro, GitHub, GitHub Actions, GitHub Copilot, Hugo, OpenUsage, VS Code
+## Tools he uses (36)
+- code-ai: Astro, ExifTool, FFmpeg, GSAP, GitHub, GitHub Actions, GitHub Copilot, Hugo, HyperFrames, OpenUsage, VS Code
 - focus: Focus Brick, Foqos
 - network: Beszel, BorgBackup, Cloudflare Pages, Cloudflare Tunnel, Dozzle, Home Assistant, Homepage, Immich, Nginx Proxy Manager, Pi-hole, Portainer, Tailscale, Uptime Kuma, n8n
 - productivity: Bitwarden, Karakeep, Raycast
 - research: Zotero
-- terminal: Atuin, Ghostty, Oh My Zsh, chezmoi
+- terminal: Atuin, Ghostty, Oh My Zsh, Rex, chezmoi
 
 ## CV (18 entries)
 - sections available via get_cv_section: activities, awards, certifications, education, experience, volunteer
