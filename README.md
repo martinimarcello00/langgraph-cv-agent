@@ -90,6 +90,7 @@ See `.env.example` for a complete list.
 |----------|-------------|----------|
 | `OPENAI_API_KEY` | Your OpenAI API Key. | **Yes** |
 | `OPENAI_MODEL` | Model used by the agent and usage tracking (default `gpt-5.4-nano`). | No |
+| `OPENAI_REASONING_EFFORT` | Reasoning effort (default `none`). Keep `none` for `gpt-5.4-nano` tool calls on Chat Completions. | No |
 | `OPENAI_ADMIN_API_KEY`| Fallback key for usage tracking if distinct from main key. | No |
 | `DAILY_TOKEN_LIMIT` | Max tokens per day (default `50000`). | No |
 | `MAILGUN_API_KEY` | API Key for Mailgun (if email features needed). | No |

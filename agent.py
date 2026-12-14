@@ -21,9 +21,8 @@ load_dotenv()
 llm = ChatOpenAI(
     model=MODEL_NAME,
     api_key=os.getenv("OPENAI_API_KEY"),
-    # Left at the default on purpose: reasoning_effort="minimal" cut latency but
-    # made the model skip tool calls on roughly two questions in three.
-    reasoning_effort=os.getenv("OPENAI_REASONING_EFFORT", "medium"),
+    # gpt-5.4-nano requires no reasoning for tools on Chat Completions.
+    reasoning_effort=os.getenv("OPENAI_REASONING_EFFORT", "none"),
     stream_usage=True,
 )
 llm_with_tools = llm.bind_tools(tools)
