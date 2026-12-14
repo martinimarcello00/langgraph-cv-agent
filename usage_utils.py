@@ -22,7 +22,7 @@ USAGE_API_URL = "https://api.openai.com/v1/organization/usage/completions"
 REQUEST_TIMEOUT_SECONDS = 10.0
 
 # Shared by the agent (which model to call) and the budget (which model to meter).
-MODEL_NAME = os.getenv("OPENAI_MODEL", "gpt-5-nano")
+MODEL_NAME = os.getenv("OPENAI_MODEL", "gpt-5.4-nano")
 
 _ZERO_USAGE = {"input_tokens": 0, "output_tokens": 0, "total_tokens": 0}
 
@@ -66,7 +66,7 @@ async def fetch_today_model_usage(model_name: str) -> Dict[str, int]:
     if not buckets:
         return dict(_ZERO_USAGE)
 
-    # Match partially so "gpt-5-nano-2025-08-07" still counts against "gpt-5-nano".
+    # Include dated model variants in usage for the configured model.
     target = model_name.lower()
     aggregate = dict(_ZERO_USAGE)
     for result in buckets[0].get("results", []):
