@@ -13,7 +13,8 @@ chromadb
 tiktoken
 langchain_community
 langchain-text-splitters
-fastembed
+# LangChain Community 0.4.2 compares version strings and rejects FastEmbed 0.10.0.
+fastembed==0.9.1
 langchain_chroma
 tqdm
 gradio
