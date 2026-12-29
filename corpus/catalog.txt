@@ -19,7 +19,8 @@ write the title as a link instead.
 - malbo-booking-engine | Malbo Fishing Lake — Booking Engine (2026) | WordPress site and custom booking plugin for a fishing lake, with real-time availability, Stripe payments a... | tech: Wordpress, PHP, JavaScript, Stripe, MySQL, HTML
 - brevis-url-shortener | Brevis URL Shortener (2026) | An internal URL management platform for the NECST lab, with guided short links, ownership-aware conflict ha... | tech: Python, Django, PostgreSQL, Tailwind CSS, JavaScript, SweetAlert2, Gunicorn, short.io API
 
-## Blog posts (7)  -  link as https://marcellomartini.tech/posts/<id>/
+## Blog posts (8)  -  link as https://marcellomartini.tech/posts/<id>/
+- cornice-built-by-agents | Cornice: an iPhone app built by agents, with me in the loop (2026-12-29) | Over the holidays I built Cornice, an iPhone app that sorts a photo library one event at a time with Apple...
 - wrapped-2026 | A year of change, cut to the beat (2026-12-13) | How I built a personal 2026 Wrapped with AI agents, HyperFrames and Astro: an Instagram Reel, interactive S...
 - bridges-in-boston | BRIDGES in Boston (2026-11-07) | Presenting my research at MIT, Boston University and Northeastern University during BRIDGES 2026. Pitch sli...
 - chatbot-without-a-server | The price of a chatbot on a site with no server (2026-09-10) | My site has no server and still answers questions. The agent runs free on a Hugging Face Space, a ping from...
@@ -28,7 +29,8 @@ write the title as a link instead.
 - terminal-from-a-git-clone | Rebuilding my terminal from a git clone (2026-08-20) | A new Mac gets my whole terminal back in one command: Ghostty, zsh with four plugins that earn their keep,...
 - tools-i-actually-use | The tools I actually use (2026-08-19) | Three small tools that changed how I work every day: chezmoi for dotfiles, Atuin for shell history, and a l...
 
-## Pages (7)  -  link as https://marcellomartini.tech/<id>/
+## Pages (8)  -  link as https://marcellomartini.tech/<id>/
+- tools/ai | AI Tools | The coding agents, MCP servers and skills Marcello Martini uses every week, his curated picks among them, a...
 - posts-index | Blog | Notes on what I am building, and why it ended up that way.
 - privacy | Privacy | What this site collects, what it does not, and which third parties are involved.
 - projects-index | Projects | Everything I have built, with the stack behind each one.
@@ -41,10 +43,11 @@ write the title as a link instead.
 - 1 | Beyond AI in the wild: optimizing root cause analysis with Multi-Agent Systems (2026-01-01) | 2026 | url: https://hdl.handle.net/10589/250037
 - 10.1109/JIOT.2026.3719782 | Weakly Supervised Occupancy Prediction for HVAC Optimization in Digital Twins Smart Campuses (2026-01-01) | IEEE Internet of Things Journal 2026 | url: https://doi.org/10.1109/JIOT.2026.3719782
 
-## Tools he uses (36)
-- code-ai: Astro, ExifTool, FFmpeg, GSAP, GitHub, GitHub Actions, GitHub Copilot, Hugo, HyperFrames, OpenUsage, VS Code
+## Tools he uses (103)
+- code-ai: Astro, ExifTool, FFmpeg, FluidVoice, GSAP, GitHub, GitHub Actions, GitHub Copilot, Hugo, HyperFrames, OpenUsage, VS Code
 - focus: Focus Brick, Foqos
 - network: Beszel, BorgBackup, Cloudflare Pages, Cloudflare Tunnel, Dozzle, Home Assistant, Homepage, Immich, Nginx Proxy Manager, Pi-hole, Portainer, Tailscale, Uptime Kuma, n8n
+- other: AI Hero, Agentic Skills, AlphaSignal, Claude Code, Codex, Computer Use, Copilot Browser, Copilot in VS Code, EGM, Figma, FluidVoice, GitHub, GitHub Copilot CLI, Herdr, Matt Pocock's skills, Notion, Rex, Salvatore Sanfilippo, Spec Kit, Superhuman AI, Superpowers, TLDR AI, UI UX Pro Max, YouTube, Zotero, app-store-screenshots, banner-design, brainstorming, brand, browser-use, code-review, codebase-design, daily.dev, design, design-system, device-interaction, dispatching-parallel-agents, domain-modeling, executing-plans, find-skills, finishing-a-development-branch, grilling, hyperframes, impeccable, playwright-cli, pptx, pr, prototype, receiving-code-review, requesting-code-review, research, rex, rex-code-layout, slides, subagent-driven-development, swiftui-specialist, swiftui-whats-new-27, systematic-debugging, test-driven-development, ui-styling, ui-ux-pro-max, using-git-worktrees, using-superpowers, verification-before-completion, writing-plans, writing-skills
 - productivity: Bitwarden, Karakeep, Raycast
 - research: Zotero
 - terminal: Atuin, Ghostty, Oh My Zsh, Rex, chezmoi

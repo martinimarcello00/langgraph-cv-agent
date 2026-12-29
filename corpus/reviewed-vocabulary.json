@@ -12,6 +12,9 @@
       "vpn",
       "wireguard"
     ],
+    "posts/cornice-built-by-agents": [
+      "tailscale"
+    ],
     "projects/brevis-url-shortener": [
       "proxy"
     ],
